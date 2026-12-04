@@ -1,0 +1,12 @@
+model,manufacturer,max_range_km,pax_typical_min,pax_typical_max,mtow_t,seating_basis,source
+A319neo,Airbus,6950,120,150,75.5,two-class typical,Airbus A320 Family Facts and Figures (Nov 2025)
+A320neo,Airbus,6400,150,180,79.0,two-class typical,Airbus A320 Family Facts and Figures (Nov 2025)
+A321neo,Airbus,8700,180,220,101.0,two-class typical,Airbus A320 Family Facts and Figures (Nov 2025)
+A350-900,Airbus,15750,332,352,283.0,three-class typical; high gross weight version (8500 nmi),Airbus A350 Family Facts and Figures (Nov 2025)
+A350-1000,Airbus,16700,375,400,322.0,three-class typical; high gross weight version (9000 nmi),Airbus A350 Family Facts and Figures (Nov 2025)
+737-8,Boeing,6480,160,180,82.6,two-class range,https://www.boeing.com/commercial/737max
+737-9,Boeing,6110,175,195,88.3,two-class range,https://www.boeing.com/commercial/737max
+787-8,Boeing,14820,200,275,227.9,two-class range,https://www.boeing.com/commercial/787
+787-9,Boeing,15370,250,325,259.2,two-class range,https://www.boeing.com/commercial/787
+787-10,Boeing,13890,300,375,260.4,two-class range,https://www.boeing.com/commercial/787
+777-300ER,Boeing,13890,350,425,351.5,two-class range,https://www.boeing.com/commercial/777
