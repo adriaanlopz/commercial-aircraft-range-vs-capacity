@@ -12,7 +12,7 @@ The data are the manufacturers' own published figures, not airline operating dat
 
 | Column | Meaning |
 |---|---|
-| `max_range_km` | Maximum range in km. Boeing publishes nautical miles; the file stores the km figure from the same document. |
+| `max_range_km` | Maximum range in km. Airbus publishes km and nautical miles, and the file uses its published km figure. Boeing publishes nautical miles; the file stores the conversion (1 nmi = 1.852 km), rounded to the nearest 10 km. |
 | `pax_typical_min`, `pax_typical_max` | Typical passenger range. |
 | `mtow_t` | Maximum takeoff weight, in tonnes. |
 | `seating_basis` | The layout the passenger figures refer to. |
